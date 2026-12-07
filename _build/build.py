@@ -604,7 +604,7 @@ def page_actualites():
 <section aria-label="À la une" style="padding-bottom: clamp(56px, 6cqw, 96px)">
 <div style="{WRAP}">
 <a href="/actualites/{une["slug"]}/" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px clamp(32px, 4cqw, 64px); align-items: center; color: #171717; text-decoration: none; padding-top: 32px; border-top: 1px solid #171717">
-<span style="display: block; overflow: hidden; border-radius: 16px; background: #171717"><img src="/assets/img/actualites/{une["slug"]}-yedra-carte.webp" alt="{e(une["visuel_alt"])}" width="800" height="450" fetchpriority="high" style="display: block; width: 100%; height: auto"></span>
+<span style="display: block; overflow: hidden; border-radius: 16px; background: #171717"><img src="/assets/img/actualites/{une["slug"]}-nuit-carte.webp" alt="{e(une["visuel_alt"])}" width="800" height="450" fetchpriority="high" style="display: block; width: 100%; height: auto"></span>
 <span style="display: flex; flex-direction: column; gap: 20px">
 <span style="{MONO}; font-size: 12px; color: #5c5c5c"><time datetime="{une["date"]}">{une["date_affichee"]}</time> · {e(une["rubrique"])}</span>
 <span style="{TIGHT}; font-size: clamp(28px, 3cqw, 40px); line-height: 1.1; letter-spacing: -0.025em">{e(une["titre"])} <span style="color: #8a8a8a">{e(une["suite"])}</span></span>
