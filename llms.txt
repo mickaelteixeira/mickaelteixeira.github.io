@@ -43,6 +43,7 @@ Mickaël Teixeira has been a PHP developer since 2009 and a freelance developer 
 
 ## Actualités
 
+- [La valeur de l’IDE se déplace](https://mickaelteixeira.github.io/actualites/jetbrains-ide-agents/) : 2 décembre 2026. JetBrains prévoit de réduire ses effectifs et continue d’investir dans ses environnements de développement. Pour moi, ces deux décisions posent une même question sur ce qui justifie encore le prix d’un IDE.
 - [Yedra. Et pour une fois, je suis allé au bout](https://mickaelteixeira.github.io/actualites/yedra-crm-ecoles/) : 13 août 2026. Je construis Yedra pour réunir le fichier des familles, les demandes et les échanges avec les parents. Six modules, des choix concrets, et une ouverture prévue fin 2026 avec des écoles pilotes.
 - [Playwright, aussi pour le design](https://mickaelteixeira.github.io/actualites/playwright-mcp-design-frontend/) : 20 juillet 2026. Un frontend peut fonctionner et rester loin de ce que j’avais en tête. Avec Playwright MCP, j’intègre le navigateur à ma méthode de travail avec Claude.
 - [DeepSeek en local avec DwarfStar](https://mickaelteixeira.github.io/actualites/dwarfstar-deepseek-local/) : 15 juillet 2026. DwarfStar propose une autre façon d’utiliser DeepSeek V4 Flash : l’exécuter en local. De quoi me donner envie de regarder de près la mémoire nécessaire et les choix techniques.
