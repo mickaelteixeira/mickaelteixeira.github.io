@@ -1,5 +1,152 @@
 [
  {
+  "id": "A13",
+  "date": "2026-12-02",
+  "date_affichee": "2 décembre 2026",
+  "slug": "jetbrains-ide-agents",
+  "rubrique": "IA et métier",
+  "titre": "La valeur de l’IDE se déplace.",
+  "suite": "Quand un agent écrit le code, l’éditeur peut encore faire gagner du temps à celui qui doit le relire.",
+  "chapo": "JetBrains prévoit de réduire ses effectifs et continue d’investir dans ses environnements de développement. Pour moi, ces deux décisions posent une même question sur ce qui justifie encore le prix d’un IDE.",
+  "meta_description": "JetBrains prévoit de réduire ses effectifs. Mon regard de développeur sur les agents IA, la relecture et ce qui justifie encore le prix d’un IDE.",
+  "temps_lecture": 4,
+  "corps": [
+   {
+    "type": "p",
+    "texte": "Le 1er décembre 2026, JetBrains a proposé à ses salariés éligibles de partir avec une indemnité. Kirill Skrygan, son dirigeant, prévoit une équipe plus petite et des réaffectations entre projets. Il explique que l’IA change la manière de développer des logiciels et ce que les clients attendent de JetBrains. Dans le même texte, il s’engage à poursuivre le développement des IDE. Il compte notamment sur ces outils pour aider les équipes à vérifier le code produit par un agent."
+   },
+   {
+    "type": "h2",
+    "texte": "L’enquête mesure un usage régulier."
+   },
+   {
+    "type": "p",
+    "texte": "Stack Overflow demande quels environnements de développement et éditeurs de code les répondants ont utilisés régulièrement au cours de l’année écoulée. Plusieurs réponses sont possibles. Entre les éditions 2025 et 2026, VS Code passe de 75,9 % à 70,9 %, IntelliJ IDEA de 27,1 % à 24,3 % et PyCharm de 15 % à 13,5 %. La question a recueilli 26 143 réponses la première année et 13 193 la seconde."
+   },
+   {
+    "type": "p",
+    "texte": "Imaginons un développeur qui ouvre toujours le même éditeur mais qui commence désormais ses tâches dans un terminal. Il cocherait la même case les deux années. Ce changement d’habitude passerait inaperçu dans le graphique. Et quand la proportion baisse, comme pour IntelliJ IDEA, j’ignore combien de répondants ont changé d’outil ou résilié un abonnement."
+   },
+   {
+    "type": "p",
+    "texte": "Dans un entretien avec Gergely Orosz publié le 16 novembre 2026, Satya Nadella raconte ce qui a surpris Microsoft avec Claude Code. En six mois environ, la ligne de commande a pris une place que son entreprise pensait acquise à l’éditeur. Il envisage aussi que l’IDE revienne au premier plan. Je retiens de son récit la vitesse à laquelle le point de départ d’une tâche peut changer."
+   },
+   {
+    "type": "h2",
+    "texte": "La relecture ramène au code."
+   },
+   {
+    "type": "p",
+    "texte": "Une autre question de Stack Overflow porte sur les tâches déléguées à un outil ou à un agent IA au cours des trente jours précédents. Sur 13 756 répondants, 72,9 % citent l’écriture, la modification ou la génération de code. Pour 44,9 %, il s’agit d’examiner du code, une pull request ou une modification technique. Une même personne pouvait déclarer les deux usages. La question laisse ouverte la décision finale d’accepter le changement."
+   },
+   {
+    "type": "p",
+    "texte": "Prenons une API qui reçoit deux fois la même demande de création de commande. Un agent pourrait proposer d’ignorer le second appel et fournir un test qui valide ce choix. Il resterait à vérifier ce qu’attend le logiciel qui a envoyé la demande. S’il réessaie parce qu’il n’a jamais reçu la première réponse, il peut avoir besoin de retrouver la commande déjà créée. Un test peut réussir tout en laissant cette question entière."
+   },
+   {
+    "type": "p",
+    "texte": "C’est là que je vois encore l’intérêt de l’éditeur. Je veux pouvoir passer de la méthode modifiée au code qui l’appelle, puis au test qui fixe le comportement attendu. Avec Air, JetBrains permet de piloter des agents depuis ses IDE et d’y examiner leur travail avec les outils de test et de débogage. L’entreprise mise donc aussi sur le moment où quelqu’un reprend la main."
+   },
+   {
+    "type": "h2",
+    "texte": "La concurrence vient aussi du client."
+   },
+   {
+    "type": "p",
+    "texte": "Les environnements de développement dits agentiques, ou ADE, organisent le travail autour des tâches confiées aux agents. Orca et T3 Code en donnent deux exemples open source qui permettent de piloter Claude Code et Codex. OpenIDEA suit une autre piste. Cette application indépendante reprend les raccourcis, les fenêtres d’outils et la recherche globale d’IntelliJ IDEA autour d’un cœur écrit en Rust. Un développeur peut ainsi garder son agent en changeant d’interface, ou retrouver ses raccourcis en changeant d’éditeur."
+   },
+   {
+    "type": "p",
+    "texte": "Un client dispose encore d’une autre option. Dans l’enquête 2026 de Stack Overflow, 2 482 personnes citent le développement d’un outil interne pour remplacer un fournisseur payant. Une équipe qui utilise trois fonctions d’un logiciel peut se limiter à ces trois fonctions. Elle devra tout de même entretenir ce qu’elle a construit et décider qui s’en occupera si ses besoins changent."
+   },
+   {
+    "type": "chiffre",
+    "valeur": "54,4 %",
+    "libelle": "Parmi ces 2 482 répondants, 1 349 indiquent que leur équipe s’est aidée de l’IA pour développer l’outil destiné à remplacer un fournisseur payant.",
+    "source_url": "https://survey.stackoverflow.co/2026/technology/data/build-tool-ai"
+   },
+   {
+    "type": "encart",
+    "titre": "Je veux pouvoir expliquer le changement.",
+    "texte": "Pour choisir un outil, je partirais d’une modification que je dois accepter. Je regarderais combien de temps il me faut pour retrouver la règle concernée et vérifier ses effets. Je veux pouvoir expliquer ensuite à un collègue pourquoi je suis prêt à livrer."
+   },
+   {
+    "type": "p",
+    "texte": "J’intègre déjà des agents, dont Claude Code, à ma façon de travailler. Comme développeur backend, je paierais volontiers pour un outil qui m’aide à voir qu’une modification correcte dans un fichier pose problème dans un autre. Il pourrait encore m’être utile six mois après la livraison, le jour où il faudrait comprendre pourquoi l’API renvoie la commande existante. C’est une part du service que je voudrais retrouver dans le prix de la licence."
+   },
+   {
+    "type": "p",
+    "texte": "Pour JetBrains, le risque que j’entrevois se joue au renouvellement d’un abonnement. Un client peut continuer à développer autant de logiciels et trouver ailleurs de quoi faire le travail pour lequel il payait. Il lui reste alors à mettre en regard le prix de la licence et le temps qu’il est prêt à consacrer à son propre outil. Quand l’IA facilite la construction de cet outil, quelle difficulté justifie encore qu’il la confie à un éditeur ?"
+   }
+  ],
+  "et_depuis": "Et depuis : dans ses notes de version publiées le 7 décembre 2026, JetBrains indique qu’Air permet de voir la modification proposée par un agent avant de l’autoriser à éditer le fichier. Source : https://www.jetbrains.com/help/air/changelog-2026-12-06.html",
+  "sources": [
+   {
+    "libelle": "JetBrains — programme de départs volontaires et priorités produit, 1er décembre 2026",
+    "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/"
+   },
+   {
+    "libelle": "Stack Overflow — usage régulier des environnements de développement, enquête publiée le 29 juillet 2025",
+    "url": "https://survey.stackoverflow.co/2025/technology#1-dev-id-es"
+   },
+   {
+    "libelle": "Stack Overflow — usage régulier des éditeurs et des IDE, enquête publiée le 6 octobre 2026",
+    "url": "https://survey.stackoverflow.co/2026/technology/data/dev-ide"
+   },
+   {
+    "libelle": "The Pragmatic Engineer — entretien de Gergely Orosz avec Satya Nadella, 16 novembre 2026",
+    "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes"
+   },
+   {
+    "libelle": "The Pragmatic Engineer — propos de Satya Nadella sur les IDE, à 8 min 02 s, 16 novembre 2026",
+    "url": "https://www.youtube.com/watch?v=0NE89Nzfk20&t=482s"
+   },
+   {
+    "libelle": "Stack Overflow — tâches déléguées à un outil ou agent IA sur trente jours, 6 octobre 2026",
+    "url": "https://survey.stackoverflow.co/2026/knowledge/data/know-agent-delegate"
+   },
+   {
+    "libelle": "JetBrains — ouverture de la préversion publique d’Air comme environnement de développement agentique, mars 2026",
+    "url": "https://blog.jetbrains.com/air/2026/03/air-launches-as-public-preview-a-new-wave-of-dev-tooling-built-on-26-years-of-experience/"
+   },
+   {
+    "libelle": "Orca — dépôt officiel et gestion des sessions d’agents, consulté le 7 décembre 2026",
+    "url": "https://github.com/stablyai/orca"
+   },
+   {
+    "libelle": "T3 Code — dépôt officiel et agents pris en charge, consulté le 7 décembre 2026",
+    "url": "https://github.com/pingdotgg/t3code"
+   },
+   {
+    "libelle": "OpenIDEA — dépôt officiel, cœur Rust et fonctions inspirées d’IntelliJ IDEA, consulté le 7 décembre 2026",
+    "url": "https://github.com/l0ng-ai/openidea"
+   },
+   {
+    "libelle": "Stack Overflow — outils développés en interne pour remplacer un fournisseur, 6 octobre 2026",
+    "url": "https://survey.stackoverflow.co/2026/technology/data/build-tool"
+   },
+   {
+    "libelle": "Stack Overflow — recours à l’IA pour développer ces outils, 6 octobre 2026",
+    "url": "https://survey.stackoverflow.co/2026/technology/data/build-tool-ai"
+   },
+   {
+    "libelle": "JetBrains — aperçu des modifications dans Air, notes de version de la semaine du 6 décembre 2026",
+    "url": "https://www.jetbrains.com/help/air/changelog-2026-12-06.html"
+   }
+  ],
+  "linkedin_url": "https://www.linkedin.com/feed/update/urn:li:activity:7533918983335354369/",
+  "mots_cles": [
+   "JetBrains",
+   "IDE",
+   "agents IA",
+   "relecture de code",
+   "open source"
+  ],
+  "extrait_post": "L'IA réduit simultanément le besoin de certains logiciels et les barrières techniques à la création de leurs concurrents.",
+  "visuel_alt": "Trame de lignes : un monolithe de béton penche devant une rangée de blocs verticaux, à gauche d’une silhouette solitaire.",
+  "date_heure": "2026-12-02T16:44:19+01:00"
+ },
+ {
   "id": "A12",
   "date": "2026-08-13",
   "date_affichee": "13 août 2026",

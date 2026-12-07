@@ -4,8 +4,8 @@
   "modifie": "2026-11-25"
  },
  "/actualites/": {
-  "empreinte": "f1066dd928cb3bfe",
-  "modifie": "2026-11-15"
+  "empreinte": "9f91d5f51981d45e",
+  "modifie": "2026-12-07"
  },
  "/actualites/amodei-prevision-metier-developpeur/": {
   "empreinte": "d90188e46a46fc6c",
@@ -30,6 +30,10 @@
  "/actualites/ia-reembauches-facturation/": {
   "empreinte": "25da5f7abea53f40",
   "modifie": "2026-11-15"
+ },
+ "/actualites/jetbrains-ide-agents/": {
+  "empreinte": "ef1ec68111e68ae6",
+  "modifie": "2026-12-07"
  },
  "/actualites/mistral-gros-chaton-rumeur/": {
   "empreinte": "04d8bbe7e9ed8efc",

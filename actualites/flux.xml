@@ -5,8 +5,17 @@
 <link href="https://mickaelteixeira.github.io/actualites/flux.xml" rel="self"/>
 <link href="https://mickaelteixeira.github.io/actualites/"/>
 <id>https://mickaelteixeira.github.io/actualites/</id>
-<updated>2026-08-13T10:54:56+02:00</updated>
+<updated>2026-12-02T16:44:19+01:00</updated>
 <author><name>Mickaël Teixeira</name><uri>https://mickaelteixeira.github.io/</uri></author>
+<entry>
+<title>La valeur de l’IDE se déplace</title>
+<link href="https://mickaelteixeira.github.io/actualites/jetbrains-ide-agents/"/>
+<id>https://mickaelteixeira.github.io/actualites/jetbrains-ide-agents/</id>
+<published>2026-12-02T16:44:19+01:00</published>
+<updated>2026-12-02T16:44:19+01:00</updated>
+<category term="IA et métier"/>
+<summary>JetBrains prévoit de réduire ses effectifs et continue d’investir dans ses environnements de développement. Pour moi, ces deux décisions posent une même question sur ce qui justifie encore le prix d’un IDE.</summary>
+</entry>
 <entry>
 <title>Yedra. Et pour une fois, je suis allé au bout</title>
 <link href="https://mickaelteixeira.github.io/actualites/yedra-crm-ecoles/"/>
