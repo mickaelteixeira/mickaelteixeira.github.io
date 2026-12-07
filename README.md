@@ -24,6 +24,7 @@ Python 3.12 ou plus récent suffit pour `build.py` et `verifier.py`.
 | Une expertise, la page Parcours, les questions fréquentes, le résumé pour les IA | `_build/donnees/pages.json` |
 | Un article | `_build/donnees/articles.json` (blocs `p`, `h2`, `liste`, `citation`, `code`, `chiffre`, `encart`, `capture`) |
 | Une capture d’article | `_build/donnees/captures.json` et `assets/img/actualites/captures/` |
+| Un nouvel article tiré d’un post LinkedIn | le processus complet est dans `.claude/skills/actualite/SKILL.md` ; l’outillage dans `_build/news.py` (brief de rédaction, trame de l’illustration, ajout) et `_build/briefs/` |
 | Mentions légales, 404, merci | `_build/contenu/*.html` |
 | Styles | `_build/styles/site.css`, intégrée dans chaque page à la génération |
 | Logo, favicon, icônes | `_build/logo.py` ; son animation est dans `_build/styles/site.css` |
