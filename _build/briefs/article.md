@@ -23,7 +23,7 @@ Règle absolue : N'INVENTE RIEN. Si un fait du post ne se vérifie pas, ou se v�
 - Longueur : 700 à 900 mots dans « corps », temps de lecture 4 minutes.
 
 ÉTAPE 3 — LE FORMAT DE SORTIE
-Rends UN SEUL objet JSON valide (dans un bloc de code json), avec exactement ces champs, dans cet ordre :
+Écris l'article dans le fichier `article.json` du dossier courant : UN SEUL objet JSON valide, avec exactement ces champs, dans cet ordre :
 - "id": "{{id}}"
 - "date": "{{date}}"
 - "date_affichee": "{{date_affichee}}"
@@ -47,7 +47,7 @@ Rends UN SEUL objet JSON valide (dans un bloc de code json), avec exactement ces
 - "extrait_post": une phrase EXACTE du post
 - "visuel_alt": "Trame de lignes : à compléter"
 - "date_heure": "{{date_heure}}"
-Après le bloc JSON, liste à part : les corrections de faits par rapport au post, et ce que tu n'as pas pu vérifier.
+Écris dans `corrections.md` les corrections de faits par rapport au post et ce que tu n'as pas pu vérifier, chaque point avec son URL. Relis `article.json` avec `python3 -m json.tool article.json` avant de terminer.
 Ne génère aucune image : l'illustration est produite à part.
 
 DEUX ARTICLES EXEMPLES DU SITE (pour le ton, la structure et le format exact)
