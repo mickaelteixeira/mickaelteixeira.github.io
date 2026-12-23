@@ -19,13 +19,13 @@ Mickaël Teixeira has been a PHP developer since 2009 and a freelance developer 
 
 Page : https://mickaelteixeira.github.io/expertises/symfony/
 
-Je suis Mickaël Teixeira, développeur Symfony freelance à Bordeaux. J’écris du PHP depuis 2009 et travaille avec Symfony depuis 2014, d’une migration chez Bureau Veritas Pro aux plateformes e-commerce d’Ultra Premium Direct et de Commande.com. Freelance depuis 2025, j’interviens à distance ou sur site pour les entreprises qui font évoluer leur application, leur boutique ou leurs API.
+Je suis Mickaël Teixeira, développeur Symfony freelance à Bordeaux. J’écris du PHP depuis 2009 et travaille avec Symfony depuis 2014, d’une migration chez Bureau Veritas Pro aux plateformes e-commerce d’Ultra Premium Direct et de Commande.com. Depuis 2025, j’interviens en freelance comme expert Symfony pour faire évoluer des applications, des boutiques et des API, à distance ou sur site.
 
 En bref : Symfony : Depuis 2014 ; PHP : Depuis 2009 ; Statut : Freelance depuis 2025 ; Intervention : À distance ou sur site, notamment à Bordeaux
 
 ### Ce que je fais avec Symfony.
 
-- Migration vers Symfony : Je reprends les contraintes de l’application avant de changer son socle. Chez Bureau Veritas Pro, j’ai participé à la migration de Zend Framework 1.11 vers Symfony 2.
+- Migration vers Symfony : Si vous cherchez un prestataire Symfony pour une migration, je commence par lire le code existant. Chez Bureau Veritas Pro, j’ai participé au passage de Zend Framework 1.11 à Symfony 2.
 - Backend e-commerce : Je développe la logique métier des boutiques sur Symfony et Sylius. Chez Commande.com, mon travail portait notamment sur la logistique, les promotions et les exports.
 - API métier : Je travaille avec API Platform pour exposer les données des applications. Cette pratique traverse mes missions chez Regaz, Ultra Premium Direct et Commande.com.
 - Qualité du code : Je mets en place tests automatisés, analyse statique et intégration continue. Revues de code et décisions écrites accompagnent le travail avec l’équipe.
@@ -58,7 +58,7 @@ Une migration concerne aussi les usages et l’équipe qui exploite la plateform
 
 Page : https://mickaelteixeira.github.io/expertises/sylius/
 
-Je suis Mickaël Teixeira, développeur Sylius freelance à Bordeaux depuis 2025. Mon expérience Sylius comprend la migration d’Ultra Premium Direct, de 2022 à 2024 en poste, puis la refonte de Commande.com avec Dn’D en 2025. Pour ces plateformes e-commerce, je travaille sur le backend, la logique métier et les échanges avec les outils qui entourent la boutique.
+Je suis Mickaël Teixeira, développeur Sylius freelance à Bordeaux depuis 2025. Mon expérience Sylius comprend la migration d’Ultra Premium Direct, de 2022 à 2024 en poste, puis la refonte de Commande.com avec Dn’D en 2025. Comme expert Sylius, je travaille sur le backend, la logique métier et les échanges avec les outils qui entourent la boutique.
 
 En bref : Références : Ultra Premium Direct et Commande.com ; Migration : Ultra Premium Direct, 2022–2024 ; Headless : Commande.com, avec Dn’D, en 2025 ; Intervention : À distance, ou sur site à Bordeaux, Paris, Lyon, Lille, Nantes
 
@@ -88,7 +88,7 @@ Chez Commande.com, la refonte comprenait aussi les échanges avec les systèmes 
 
 **Pouvez-vous relier Sylius à notre ERP et aux transporteurs ?** Oui, ces flux faisaient partie de ma mission Commande.com. J’y ai travaillé sur les échanges avec l’ERP, les transporteurs et les outils internes.
 
-**Un développeur Sylius freelance peut-il rejoindre notre agence ?** Oui, j’ai travaillé en freelance avec Dn’D pour Commande.com. Cette mission comprenait le développement, une contribution à l’architecture et un accompagnement sur la stratégie technique.
+**Avez-vous déjà travaillé comme prestataire sur une refonte Sylius ?** Oui. Avec l’agence Dn’D, j’ai travaillé sur la refonte de Commande.com d’avril à juillet 2025. J’y ai intégré le moteur Sylius et contribué aux choix d’architecture.
 
 ---
 
@@ -102,7 +102,7 @@ En bref : Outil : API Platform, avec Symfony ou Laravel ; E-commerce : Ultra Pre
 
 ### Ce que je construis avec API Platform.
 
-- Données e-commerce : J’utilise API Platform pour exposer les données d’une boutique aux outils qui les consomment. C’était son rôle chez Ultra Premium Direct, sur une plateforme Symfony et Sylius.
+- Données e-commerce : Pour une intégration d’API, je regarde quelles données doivent circuler. Chez Ultra Premium Direct, j’utilisais API Platform pour exposer les données de la boutique aux outils externes.
 - Moteur headless : Le headless sépare la boutique de la logique de commande, accessible par API. Chez Commande.com, j’ai intégré ce moteur sur Sylius et API Platform.
 - API et Laravel : Je travaille aussi avec API Platform dans un environnement Laravel. Chez MaxiCoffee, cette pile accompagne les territoires commerciaux, la facturation, la logistique et le produit.
 - Qualité des développements : Je m’appuie sur les tests automatisés, l’analyse statique et l’intégration continue. Chez Commande.com, PHPUnit, Behat et PHPStan faisaient partie de cet outillage.
@@ -122,7 +122,7 @@ La séparation des responsabilités compte aussi derrière l’API. Chez MaxiCof
 
 ### Questions fréquentes
 
-**Sur quelles missions avez-vous été développeur API Platform freelance ?** J’ai utilisé API Platform en freelance chez Commande.com en 2025 et chez MaxiCoffee de 2025 à 2026. Mes expériences précédentes avec cet outil comprennent aussi Regaz et Ultra Premium Direct.
+**Sur quels projets avez-vous travaillé comme développeur API freelance ?** En 2025, j’ai intégré avec API Platform le moteur Sylius de Commande.com. De juillet 2025 à octobre 2026, j’ai développé des modules du middle office de MaxiCoffee avec Laravel et API Platform.
 
 **Travaillez-vous uniquement sur des API REST Symfony ?** Non, je travaille également avec Laravel et API Platform, comme chez MaxiCoffee. Symfony fait partie de mon parcours depuis la migration de Bureau Veritas Pro en 2014.
 
@@ -143,8 +143,8 @@ En bref : Laravel : HeyTeam et MaxiCoffee ; Rôle salarié : Lead developer chez
 ### Ce que je fais sur une application Laravel.
 
 - Reprise Laravel : Je travaille à partir d’une application existante et de ses contraintes. Chez HeyTeam, j’ai fait évoluer une application Laravel 8 sans repartir d’une réécriture complète.
-- Architecture métier : Je structure les applications par domaines. Le DDD, ou Domain-Driven Design, donne à chaque domaine son vocabulaire et ses limites ; je l’ai pratiqué chez HeyTeam et MaxiCoffee.
-- API et interconnexions : Je relie les applications aux systèmes dont elles dépendent. Mon expérience Laravel comprend les outils SIRH chez HeyTeam et Salesforce avec API Platform chez MaxiCoffee.
+- Architecture métier : Comme spécialiste Laravel, je structure le code par domaine métier. Chez HeyTeam, j’ai refondu l’application en DDD. Chez MaxiCoffee, la facturation et la logistique formaient deux domaines distincts.
+- API et interconnexions : Pour relier un back-office sur mesure à un CRM, je pars des données à échanger. Chez MaxiCoffee, j’ai synchronisé les données clients et les territoires commerciaux du middle office avec Salesforce.
 - Accompagnement technique : J’anime les revues de code et le travail en binôme. Chez HeyTeam, mon rôle comprenait aussi les audits, les présentations internes et l’encadrement des développeurs.
 
 ### Deux contextes Laravel, du SIRH aux opérations commerciales.
@@ -200,7 +200,7 @@ Je cherche aussi à laisser une architecture que l’équipe sait faire vivre. C
 
 **Où avez-vous appliqué l’architecture hexagonale PHP ?** Chez MaxiCoffee, sur un middle office développé avec Laravel et API Platform entre 2025 et 2026. Les règles métier étaient séparées de Salesforce, des fichiers et de la base de données par des adaptateurs.
 
-**Votre expérience du DDD porte-t-elle sur Symfony ou Laravel ?** Mes missions documentées en DDD concernent Laravel, chez HeyTeam et MaxiCoffee. Mon expérience Symfony comprend notamment les migrations et l’e-commerce chez Bureau Veritas Pro, Ultra Premium Direct et Commande.com.
+**Sur quel projet PHP avez-vous travaillé comme développeur DDD freelance ?** Chez MaxiCoffee, j’ai développé des modules du middle office Laravel, notamment pour la facturation et la logistique. J’avais déjà refondu une application Laravel en DDD chez HeyTeam, où j’étais lead developer salarié.
 
 **Que recouvre votre expérience de middle office ?** Chez MaxiCoffee, j’ai travaillé sur les territoires, la facturation, la logistique et le produit. Les domaines échangeaient par messages asynchrones avec RedPanda et utilisaient des données Salesforce ainsi que des imports CSV.
 
